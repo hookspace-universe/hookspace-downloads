@@ -1,0 +1,9 @@
+version: 1.1.1
+files:
+  - url: Ordal-Setup-1.1.1.exe
+    sha512: vyXFRlwuEdZPOEeMRtO3I6uUXOgX1QNKWMZ5ej8TZd9i428VB3QChw2XkApJR4E7S0U0PZ8wypcW1FWTW4Bn6g==
+    size: 116735665
+path: Ordal-Setup-1.1.1.exe
+sha512: vyXFRlwuEdZPOEeMRtO3I6uUXOgX1QNKWMZ5ej8TZd9i428VB3QChw2XkApJR4E7S0U0PZ8wypcW1FWTW4Bn6g==
+releaseDate: '2026-12-21T15:56:53.570Z'
+releaseNotes: "- Perbaikan pembaruan otomatis: pembaruan yang ditemukan sekarang bisa diunduh."
