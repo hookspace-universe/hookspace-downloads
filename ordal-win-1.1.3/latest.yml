@@ -1,0 +1,9 @@
+version: 1.1.3
+files:
+  - url: Ordal-Setup-1.1.3.exe
+    sha512: AQaGPMnX8GowNKC+uZ+RvXUkPXlAt4Ly0BN9EpIk2D8b17ZwGAZ2oY/WP7d42eyyKYvHqgjgPXjJrzRWOaPx/Q==
+    size: 116769062
+path: Ordal-Setup-1.1.3.exe
+sha512: AQaGPMnX8GowNKC+uZ+RvXUkPXlAt4Ly0BN9EpIk2D8b17ZwGAZ2oY/WP7d42eyyKYvHqgjgPXjJrzRWOaPx/Q==
+releaseDate: '2026-12-22T06:58:31.386Z'
+releaseNotes: "- Ordal Mail, Insight, Docs, Sheet, Slide, dan PDF kini dipasang ulang otomatis di menu Start setiap Ordal dibuka, jadi terlihat sebagai app sendiri-sendiri.\n- Ordal juga muncul di Desktop saat dipasang."
