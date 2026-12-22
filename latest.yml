@@ -1,0 +1,9 @@
+version: 0.20.0
+files:
+  - url: HOOKSpace-Live-Setup-0.20.0.exe
+    sha512: j023AZgBbJKGIeUIS6f97bZ84pemJHxb4xzGn1izmycHHuGnKhM3oXxx6OEGhuX9vRIwUvzEh1euS31hIXdSwA==
+    size: 169786487
+path: HOOKSpace-Live-Setup-0.20.0.exe
+sha512: j023AZgBbJKGIeUIS6f97bZ84pemJHxb4xzGn1izmycHHuGnKhM3oXxx6OEGhuX9vRIwUvzEh1euS31hIXdSwA==
+releaseDate: '2026-12-22T05:08:45.747Z'
+releaseNotes: "- Timecode: baca LTC dari input audio, jam mengikuti timecode luar"
