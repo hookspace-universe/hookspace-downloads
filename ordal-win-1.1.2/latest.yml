@@ -1,0 +1,9 @@
+version: 1.1.2
+files:
+  - url: Ordal-Setup-1.1.2.exe
+    sha512: EW+DC/hCgCanyQ57lBCOum/48J1kUDhyaL0q2BzIqDd7oILcewxU9/NT7HFi98Hu7Ula7/1bg6POa6zWu6uzfg==
+    size: 116667147
+path: Ordal-Setup-1.1.2.exe
+sha512: EW+DC/hCgCanyQ57lBCOum/48J1kUDhyaL0q2BzIqDd7oILcewxU9/NT7HFi98Hu7Ula7/1bg6POa6zWu6uzfg==
+releaseDate: '2026-12-21T22:15:53.750Z'
+releaseNotes: "- Pemberitahuan pembaruan muncul lebih cepat, termasuk saat laptop dibuka lagi setelah lama tertutup.\n- Muncul tanda \"Versi baru Ordal tersedia\" di halaman yang sudah lama terbuka, dengan tombol muat ulang."
